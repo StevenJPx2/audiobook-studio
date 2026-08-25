@@ -46,13 +46,13 @@ macOS / Apple Silicon only (MLX requirement).
 GUI app:
 
 ```bash
-brew install --cask StevenJPx2/audiobook-studio/audiobook-studio-app
+brew install --cask StevenJPx2/taps/audiobook-studio-app
 ```
 
 CLI (`abs`):
 
 ```bash
-brew install StevenJPx2/audiobook-studio/audiobook-studio
+brew install StevenJPx2/taps/audiobook-studio
 abs doctor        # checks Ollama, models, ffmpeg, libpdfium, sidecar
 ```
 

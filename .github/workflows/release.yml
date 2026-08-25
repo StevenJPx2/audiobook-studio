@@ -8,7 +8,7 @@ name: Release
 # No crates.io publish — this is a binary application, not a library.
 #
 # Required repo secret: HOMEBREW_TAP_TOKEN — a PAT (contents:write) on
-# StevenJPx2/homebrew-audiobook-studio. Without it, steps 1-2 still run; the
+# StevenJPx2/homebrew-taps. Without it, steps 1-2 still run; the
 # formula bump (step 3) is skipped.
 
 on:
@@ -82,7 +82,7 @@ jobs:
         with:
           formula-name: audiobook-studio
           formula-path: Formula/audiobook-studio.rb
-          homebrew-tap: StevenJPx2/homebrew-audiobook-studio
+          homebrew-tap: StevenJPx2/homebrew-taps
           download-url: https://github.com/StevenJPx2/audiobook-studio/releases/download/${{ github.ref_name }}/abs-${{ steps.ver.outputs.version }}-macos-arm64.tar.gz
           commit-message: |
             audiobook-studio ${{ steps.ver.outputs.version }}
@@ -96,7 +96,7 @@ jobs:
         with:
           formula-name: audiobook-studio-app
           formula-path: Casks/audiobook-studio-app.rb
-          homebrew-tap: StevenJPx2/homebrew-audiobook-studio
+          homebrew-tap: StevenJPx2/homebrew-taps
           download-url: https://github.com/StevenJPx2/audiobook-studio/releases/download/${{ github.ref_name }}/AudiobookStudio-${{ steps.ver.outputs.version }}-macos-arm64.zip
           commit-message: |
             audiobook-studio-app ${{ steps.ver.outputs.version }}

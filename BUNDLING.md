@@ -104,9 +104,9 @@ here is the seed copy.
 Both the CLI and the GUI ship through the Homebrew tap
 (`StevenJPx2/homebrew-audiobook-studio`):
 
-- **CLI** — `brew install StevenJPx2/audiobook-studio/audiobook-studio`
+- **CLI** — `brew install StevenJPx2/taps/audiobook-studio`
   (formula, prebuilt tarball).
-- **GUI** — `brew install --cask StevenJPx2/audiobook-studio/audiobook-studio-app`
+- **GUI** — `brew install --cask StevenJPx2/taps/audiobook-studio-app`
   (cask, slim `.app` zip; the model downloads on first launch).
 
 **Codesigning is NOT required.** Homebrew installs via curl, which does not set
