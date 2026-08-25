@@ -94,7 +94,7 @@ Releases are tag-driven (`.github/workflows/release.yml`), no crates.io publish.
 3. Users `brew upgrade audiobook-studio`.
 
 **Required secret:** `HOMEBREW_TAP_TOKEN` — a PAT with `contents:write` on
-`StevenJPx2/homebrew-audiobook-studio`. If absent, the build + GitHub Release
+`StevenJPx2/homebrew-taps`. If absent, the build + GitHub Release
 still run; only the formula bump is skipped. The canonical formula lives in the
 tap at `Formula/audiobook-studio.rb`; `packaging/homebrew/audiobook-studio.rb`
 here is the seed copy.
@@ -102,7 +102,7 @@ here is the seed copy.
 ## Distribution & codesigning
 
 Both the CLI and the GUI ship through the Homebrew tap
-(`StevenJPx2/homebrew-audiobook-studio`):
+(`StevenJPx2/homebrew-taps`):
 
 - **CLI** — `brew install StevenJPx2/taps/audiobook-studio`
   (formula, prebuilt tarball).
